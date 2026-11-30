@@ -1,6 +1,109 @@
 {
   "formatVersion": 1,
-  "updated": null,
-  "count": 0,
-  "tracks": []
+  "updated": "2026-11-30",
+  "count": 6,
+  "tracks": [
+    {
+      "id": "1be8a98a-cfd8-58c0-abfc-60bbd75ebb86",
+      "slug": "circuit-jules-tacheny-mettet",
+      "name": "Circuit Jules Tacheny Mettet",
+      "country": "BE",
+      "city": "Mettet, Namur",
+      "center": {
+        "lat": 50.301014,
+        "lon": 4.651518
+      },
+      "surface": "asphalt",
+      "lengthM": 2285,
+      "license": "ODbL-1.0",
+      "path": "tracks/be/circuit-jules-tacheny-mettet.json",
+      "sha256": "22b8b3e6694e29bbe69fce4bdbccccf06339fea79e8686a7b334924209647418",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "c670c180-6989-58a1-8ee3-d02a78912938",
+      "slug": "circuit-zolder",
+      "name": "Circuit Zolder",
+      "country": "BE",
+      "city": "Heusden-Zolder, Limburg",
+      "center": {
+        "lat": 50.99065,
+        "lon": 5.256881
+      },
+      "surface": "asphalt",
+      "lengthM": 4001,
+      "license": "ODbL-1.0",
+      "path": "tracks/be/circuit-zolder.json",
+      "sha256": "eaf2a60f517412a6608efb8bdf226f75c954724b4a12c652b9663da80022ee01",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "d082e923-01ff-52a6-9163-3a779678eedc",
+      "slug": "karting-des-fagnes",
+      "name": "Karting des Fagnes",
+      "country": "BE",
+      "city": "Mariembourg, Namur",
+      "center": {
+        "lat": 50.093301,
+        "lon": 4.500317
+      },
+      "surface": "asphalt",
+      "lengthM": 1302,
+      "license": "MIT",
+      "path": "tracks/be/karting-des-fagnes.json",
+      "sha256": "63151e66f91dc23f6c804e9ce4e6d73f798ac56bb01e71581c92839a05c7be82",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "d8b248a2-7aec-50b5-bf74-f9075bc4e5b1",
+      "slug": "karting-genk",
+      "name": "Karting Genk — Pro Circuit",
+      "country": "BE",
+      "city": "Genk, Limburg",
+      "center": {
+        "lat": 50.987618,
+        "lon": 5.56389
+      },
+      "surface": "asphalt",
+      "lengthM": 1254,
+      "license": "MIT",
+      "path": "tracks/be/karting-genk.json",
+      "sha256": "0b1f5652768f70b5091946a27830f9fdd6bd6223e977b8fe696b81b60a0732e0",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "e2221bbc-cc8a-59c9-b37e-df53938ac5ee",
+      "slug": "karting-spa-francorchamps",
+      "name": "Karting de Spa-Francorchamps",
+      "country": "BE",
+      "city": "Stavelot, Liège",
+      "center": {
+        "lat": 50.432238,
+        "lon": 5.962719
+      },
+      "surface": "asphalt",
+      "lengthM": 1088,
+      "license": "ODbL-1.0",
+      "path": "tracks/be/karting-spa-francorchamps.json",
+      "sha256": "540bb3acaf39aa1e27da60047c0d9ddcef29a71254ea8fffd49270166f12e764",
+      "updated": "2026-11-30"
+    },
+    {
+      "id": "069242b8-0ae7-5cb8-85de-9c378bcfb2d6",
+      "slug": "spa-francorchamps",
+      "name": "Circuit de Spa-Francorchamps",
+      "country": "BE",
+      "city": "Stavelot, Liège",
+      "center": {
+        "lat": 50.437098,
+        "lon": 5.967613
+      },
+      "surface": "asphalt",
+      "lengthM": 6995,
+      "license": "ODbL-1.0",
+      "path": "tracks/be/spa-francorchamps.json",
+      "sha256": "c37853cb8577e8d8cd891d973a131ca54fb3321082f273a111463d3ab01d676d",
+      "updated": "2026-11-30"
+    }
+  ]
 }
